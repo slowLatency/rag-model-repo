@@ -16,9 +16,3 @@ for doc in results:
 llm = ChatOpenAI()
 response = llm.invoke(f"Answer the question {question} based on the following context {context_text}")
 print(response.content)
-
-# context = "You are a resume reviewer, whose main task is to review the resumes and answer any questions related to the resume."
-# llm = ChatOpenAI()
-# response = llm.invoke(f"Answer the question {question} based on the following context {context}")
-# print("Printing Answer....")
-# print(response.content)
